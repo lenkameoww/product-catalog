@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Оранжерея | Каталог растений</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <h1>🪴 Моя оранжерея</h1>
+  </header>
+
+  <main class="container">
+    <!-- Панель управления -->
+    <section class="controls">
+      <input type="text" id="search-input" placeholder="🔍 Поиск растения или товара...">
+      
+      <select id="category-select">
+        <option value="all">Все категории</option>
+        <!-- Категории добавятся через JS -->
+      </select>
+
+      <!-- Сортировка -->
+      <select id="sort-select">
+        <option value="default">Без сортировки</option>
+        <option value="asc">Сначала дешевле</option>
+        <option value="desc">Сначала дороже</option>
+      </select>
+    </section>
+
+    <!-- Сетка товаров -->
+    <section id="products-container" class="products-grid">
+      <!-- Сюда JS будет вставлять карточки -->
+    </section>
+  </main>
+
+  <!-- type="module" для работы ES-модулей -->
+  <script src="app.js" type="module"></script>
+</body>
+</html>
